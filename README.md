@@ -1,14 +1,21 @@
-# Simple-blog
-User will register/login to the blog.
-• User will select a post to read and may write a comment.
-• User may write a new Post.
-• Post has many comments and an area that allow users to write
-their comments.
+# Simple Blog Platform
 
-Project Web Pages:
-1. Home page
-2. Post Page, contains (Post title, Post body, all comments for this
-post and a text area for new comment).
-3. Registration Page
-4. Login Page
-5. Add New Post
+A full-stack blog application built with Laravel. Users can register, log in, create posts, and leave comments.
+
+## Tech Stack
+- **Framework:** Laravel (PHP)
+- **Database:** MySQL
+- **Frontend:** Blade, HTML, CSS
+
+## Features
+- User Authentication (Register/Login/Logout)
+- Create, Read, Update, Delete (CRUD) Posts
+- Comment system on posts
+- Relationship mapping (User -> Posts -> Comments)
+
+## How to Run Locally
+1. Clone the repo: `git clone https://github.com/rimon512/Simple-blog.git`
+2. Install dependencies: `composer install`
+3. Copy `.env.example` to `.env` and configure your MySQL database credentials.
+4. Run migrations: `php artisan migrate`
+5. Start the server: `php artisan serve`
